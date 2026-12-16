@@ -12,6 +12,7 @@ the cache.
    installation
    compatibility
    quickstart
+   matkv
    /mp/configuration
    benchmarking
    kv_cache_calculator

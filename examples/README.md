@@ -24,6 +24,11 @@ storage backends, and SDK demos.
 LMCache runs as a standalone server (`lmcache server`). Engines connect to it
 over gRPC / HTTP.
 
+### Single-GPU document reuse
+
+[MatKV with vLLM](matkv/README.md) shows how to precompute document KV,
+reuse it inside a longer prompt, and restore the index after a server restart.
+
 ### Tier 2 — Disaggregated Prefill and Multi-Instance Sharing
 
 | Example | What it does | Hardware |
